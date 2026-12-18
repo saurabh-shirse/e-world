@@ -18,7 +18,8 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                 echo "Deploy Success"
+                 echo "Deploy Success - Poll SCM test"
+
             }
         }
     }
