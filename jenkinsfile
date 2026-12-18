@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Git-Pull') {
             steps {
-               git branch: 'main', url: 'https://github.com/ramsahu360/e-world.git'
+                git branch: 'main', url: 'https://github.com/saurabh-shirse/e-world.git'
             }
         }
         stage('Build') {
@@ -13,13 +13,12 @@ pipeline {
         }
         stage('Test') {
             steps {
-               echo "Test Success"
+                echo "Test Success"
             }
         }
         stage('Deploy') {
             steps {
-                 echo "Deploy Success - Poll SCM test"
-
+                echo "Deploy Success - Poll SCM test v3"
             }
         }
     }
